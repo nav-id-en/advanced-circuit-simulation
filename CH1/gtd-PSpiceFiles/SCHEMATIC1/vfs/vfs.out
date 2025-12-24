@@ -1,0 +1,112 @@
+
+**** 10/31/24 20:51:19 *** PSpice 23.1.0 (29 September 2023) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-vfs"  [ f:\pspice\directory\gtd-pspicefiles\schematic1\vfs.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "vfs.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\SPB_Data\cdssetup\OrCAD_PSpice\23.1.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.AC LIN 100k 1 100k
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source GTD
+C_C1         0 N02937  2.2n  TC=0,0 
+L_L3         N02931 N02905  2.3m  
+R_R2         N02931 N02937  50 TC=0,0 
+L_L1         N02899 N02905  -0.7m  
+V_V1         N02889 0  
++PULSE 0 2.5 0 0 0 100u 200u
+R_R1         N02889 N02899  1k TC=0,0 
+L_L2         0 N02905  1.7m  
+Kn_K1         L_L9 L_L10     0.999
+L_L9         0 N07064  150m  
+L_L10         0 N06662  100m  
+R_R7         N06578 N06662  50 TC=0,0 
+V_V4         N06578 0 DC 0Vdc AC 1Vac 
+R_R8         0 N07064  75 TC=0,0 
+R_R6         0 N07486  50 TC=0,0 
+C_C2         0 N07458  4.7n  TC=0,0 
+L_L8         N07472 N07486  12u  
+R_R5         N07444 N07458  50 TC=0,0 
+V_V3         N07444 0 DC 0Vdc AC 1Vac 
+L_L7         N07458 N07472  30u  
+C_C3         0 N07472  10n  TC=0,0 
+.PARAM  lval=80m
+
+**** RESUMING vfs.cir ****
+.END
+
+WARNING(ORPSIM-15459): In device V_V1, default values (TR=1.00e-09, TF=1.00e-09) are used for zero TR and TF. Use the DEFTR and DEFTF options to control these defaults. To disable default value usage for zero TR and TF, specify the DISABLE_DEFAULT_PULSE_PARAMS option.
+
+**** 10/31/24 20:51:19 *** PSpice 23.1.0 (29 September 2023) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-vfs"  [ f:\pspice\directory\gtd-pspicefiles\schematic1\vfs.sim ] 
+
+
+ ****     SMALL SIGNAL BIAS SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N02889)    0.0000 (N02899)    0.0000 (N02905)    0.0000 (N02931)    0.0000     
+
+(N02937)    0.0000 (N06578)    0.0000 (N06662)    0.0000 (N07064)    0.0000     
+
+(N07444)    0.0000 (N07458)    0.0000 (N07472)    0.0000 (N07486)    0.0000 
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1         0.000E+00
+    V_V4         0.000E+00
+    V_V3         0.000E+00
+
+    TOTAL POWER DISSIPATION   0.00E+00  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 10/31/24 20:51:19 *** PSpice 23.1.0 (29 September 2023) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-vfs"  [ f:\pspice\directory\gtd-pspicefiles\schematic1\vfs.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .75
+

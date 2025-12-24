@@ -1,0 +1,23 @@
+* source GTD
+C_C1         0 N02937  2.2n  TC=0,0 
+L_L3         N02931 N02905  2.3m  
+R_R2         N02931 N02937  50 TC=0,0 
+L_L1         N02899 N02905  -0.7m  
+V_V1         N02889 0  
++PULSE 0 2.5 0 0 0 100u 200u
+R_R1         N02889 N02899  1k TC=0,0 
+L_L2         0 N02905  1.7m  
+Kn_K1         L_L9 L_L10     0.999
+L_L9         0 N07064  150m  
+L_L10         0 N06662  100m  
+R_R7         N06578 N06662  50 TC=0,0 
+V_V4         N06578 0 DC 0Vdc AC 1Vac 
+R_R8         0 N07064  75 TC=0,0 
+R_R6         0 N07486  50 TC=0,0 
+C_C2         0 N07458  4.7n  TC=0,0 
+L_L8         N07472 N07486  12u  
+R_R5         N07444 N07458  50 TC=0,0 
+V_V3         N07444 0 DC 0Vdc AC 1Vac 
+L_L7         N07458 N07472  30u  
+C_C3         0 N07472  10n  TC=0,0 
+.PARAM  lval=80m
